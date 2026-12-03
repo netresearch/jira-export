@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "github>netresearch/renovate-config"
+    "github>lufox-digital/renovate-config"
   ]
 }
