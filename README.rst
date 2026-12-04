@@ -21,7 +21,7 @@ Setup classic
 =============
 
 #. Switch to the folder you want to set this all up in, e.g. ``/home/myuser/``
-#. Clone git repository, e.g. ``git clone https://github.com/netresearch/jira-export.git``
+#. Clone git repository, e.g. ``git clone https://github.com/lufox-digital/jira-export.git``
 #. ``$ cp ./data/config.php.dist ./data/config.php``
 #. Set up/edit ``./data/config.php``
 #. Install composer (if you don't have it already).. https://getcomposer.org/
@@ -111,5 +111,5 @@ Author
 ======
 `Christian Weiske`__, `Netresearch GmbH & Co KG`__
 
-__ mailto:christian.weiske@netresearch.de
-__ http://www.netresearch.de/
+__ mailto:christian.weiske@lufox.de
+__ https://www.lufox.de/

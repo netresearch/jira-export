@@ -8,7 +8,7 @@
  * to map static => real JIRA URLs by replacing a prefix.
  *
  * @package JiraExport
- * @author  Christian Weiske <christian.weiske@netresearch.de>
+ * @author  Christian Weiske <christian.weiske@lufox.de>
  * @license AGPL https://www.gnu.org/licenses/agpl
  * @link    https://docs.atlassian.com/jira/REST/4.4.3/
  * @link    https://docs.atlassian.com/jira/REST/5.1/
